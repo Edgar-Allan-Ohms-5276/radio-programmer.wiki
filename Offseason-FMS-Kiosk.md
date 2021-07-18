@@ -12,7 +12,7 @@ The off-season setup is intended for the case where all robots connect to single
 - If Program Double Check is enabled, the programmer will ping the expected IP address to confirm that the radio was successfully programmed. This requires setting static IP addresses on the host computer (see below)
 
 After pressing Start Kiosk, the Programmer will go Full-Screen. It will attempt to block a user from opening other programs, although it is not perfect.
-![Kiosk](https://i.imgur.com/GZiHBKJ.png?)
+![Kiosk](https://i.imgur.com/GZiHBKJ.png)
 The kiosk can be closed with Alt+F4
 
 # Set Static IP Addresses
