@@ -35,7 +35,7 @@ The kiosk can be closed with Alt+F4
 
 ![Change adapter Settings](https://i.imgur.com/domnkKr.png)
 
-5. On the left, click Right click on the desired adapter, and select Properties
+5. Right click on the desired adapter, and select Properties
 
 ![Ethernet Properties](https://i.imgur.com/ItArqrz.png)
 
