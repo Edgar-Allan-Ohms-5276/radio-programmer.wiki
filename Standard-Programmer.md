@@ -7,7 +7,7 @@ The Standard Programmer allows teams to program their robots for WIFI connectivi
 - Robot Name is an optional name to append to the SSID (WIFI Network Name).
 - Wifi Band is the band (2.4GHz/5GHz) that the radio will broadcast on
 - If Firewall is checked, the radio firewall will be configured to attempt to mimic the port blocking behavior of the firewall present on the FRC field. For a list of open ports, please see the FRC Game Manual.
-- If Bandwidth Limit is checked,, the radio enforces a 4 Mbps bandwidth limit like it does when programmed at events
+- If Bandwidth Limit is checked, the radio enforces a 4 Mbps bandwidth limit like it does when programmed at events
 
 ![Programming](https://i.imgur.com/RQZDrKf.png)
 
