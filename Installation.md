@@ -1,11 +1,9 @@
-## Installation
-
-### Windows
+## Windows
 
 1. Install npcap from https://nmap.org/npcap/dist/npcap-1.00.exe
 2. Run the latest windows installer from the [releases page](https://github.com/Edgar-Allan-Ohms-5276/radio-programmer/releases)
 
-### Linux
+## Linux
 
 (the below instructions are written for Ubuntu, but should be similar for most distros)
 
