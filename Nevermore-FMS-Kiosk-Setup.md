@@ -16,4 +16,8 @@ The Nevermore FMS setup is intended for the case where robots connect to a speci
 
 After pressing Start Kiosk, the Programmer will go Full-Screen. It will attempt to block a user from opening other programs, although it is not perfect.
 ![Kiosk](https://i.imgur.com/IQCDGM3.png)
-The kiosk can be closed with Alt+F4
+
+Using the key combination N+V+R will bring up the status screen
+![Status Screen](https://i.imgur.com/7oa0pQ8.png)
+
+Here you can see which teams have been programmed, as well as exit the kiosk.
