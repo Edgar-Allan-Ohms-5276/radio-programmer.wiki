@@ -13,9 +13,11 @@ The off-season setup is intended for the case where all robots connect to single
 
 After pressing Start Kiosk, the Programmer will go Full-Screen. It will attempt to block a user from opening other programs, although it is not perfect.
 ![Kiosk](https://i.imgur.com/GZiHBKJ.png)
-The kiosk can be closed with Alt+F4
+The kiosk can be closed with the key combination N+V+R
 
 # Set Static IP Addresses
+
+EAO Radio Programmer will attempt to set static IP Addresses automatically. However, if you need to do this step manually, here are some instructions:
 
 ### Windows
 
